@@ -1,0 +1,15 @@
+Core data analysis
+
+numpy pandas
+
+Machine learning and preprocessing
+
+scikit-learn joblib
+
+Visualisation
+
+matplotlib seaborn plotly
+
+Notebook environment
+
+jupyter ipykernel
